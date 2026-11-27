@@ -1,0 +1,7 @@
+{
+  "extraPaths": [
+    "simulador_electroiman"
+  ],
+  "venvPath": ".",
+  "venv": ".venv"
+}
